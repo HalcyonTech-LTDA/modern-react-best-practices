@@ -1,0 +1,37 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "modern-react-best-practices",
+  "displayName": "Modern React Best Practices",
+  "version": "1.0.0",
+  "description": "Production-strict modern React 19+ and TypeScript 5.9+ SPA best practices covering clean component architecture, React Router v7, TanStack Query v5, openapi-typescript, Zod v4, Tailwind CSS v4, WCAG 2.2 AA accessibility, Vite 8+ Rolldown builds, S3/CloudFront CSP & PII hygiene, Vitest v5, Playwright E2E, ESLint v10 flat config, and Prettier.",
+  "author": {
+    "name": "Halcyon Tech",
+    "url": "https://github.com/HalcyonTech-LTDA"
+  },
+  "homepage": "https://github.com/HalcyonTech-LTDA/modern-react-best-practices",
+  "repository": "https://github.com/HalcyonTech-LTDA/modern-react-best-practices",
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "plugin",
+    "react",
+    "react-19",
+    "typescript",
+    "react-router",
+    "tanstack-query",
+    "zod",
+    "tailwindcss",
+    "vite",
+    "vitest",
+    "playwright",
+    "eslint",
+    "wcag",
+    "best-practices"
+  ],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Refactor this React feature to React 19 + TypeScript 5.9 strict architecture with Smart/Presentational split, Error Boundaries, and zero abusive useEffect",
+    "Design a contract-first data layer using openapi-typescript, Zod v4 boundary validation, and TanStack Query v5 with queryKey factories and AbortSignal cancellation",
+    "Audit this Vite 8 SPA for Tailwind v4 CSS-first tokens, WCAG 2.2 AA accessibility, S3/CloudFront CSP readiness, Vitest v5 coverage, and ESLint v10 flat config"
+  ]
+}
